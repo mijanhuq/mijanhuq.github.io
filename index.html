@@ -3,14 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mijan Huq - Personal Website</title>
+    <title>Mijan Huq</title>
+    <meta name="description" content="Mijan Huq: quantitative engineer in finance and physicist. Portfolio risk engines, high-performance Monte Carlo, numerical relativity and AI-assisted research.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <nav>
+            <a class="brand" href="index.html">Mijan Huq</a>
             <ul>
                 <li><a href="#about">About</a></li>
+                <li><a href="#journey">Journey</a></li>
                 <li><a href="#research">Research</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#publications">Publications</a></li>
@@ -20,9 +26,15 @@
 
     <main>
         <section id="hero">
-            <div class="container">
+            <div class="container hero-text">
                 <h1>Mijan Huq</h1>
                 <p class="subtitle">Quantitative Engineer in Finance &middot; Physicist</p>
+                <p class="tagline">From colliding black holes to portfolio risk engines.</p>
+                <p class="links">
+                    <a href="https://github.com/mijanhuq">GitHub</a>
+                    <a href="https://www.linkedin.com/in/mijan-h-50021a2">LinkedIn</a>
+                    <a href="https://www.researchgate.net/profile/Mijan-Huq">ResearchGate</a>
+                </p>
             </div>
         </section>
 
@@ -36,6 +48,19 @@
                 <p>Before finance, I earned a PhD in numerical relativity at UT Austin (1996) and worked as a physicist in academia for four years, simulating black hole collisions on supercomputers. Recently I came back to the area, using AI and LLM-assisted methods to revisit problems in numerical relativity and gravitational waves; some of it is in the projects below.</p>
 
                 <p>The common thread is building scalable, high-performance computational systems, whether simulating colliding black holes or forecasting credit risk across large portfolios. I combine mathematical rigor with hands-on implementation, moving between theoretical modeling and production-scale systems, and have led several end-to-end quantitative platforms from architecture through testing and production.</p>
+            </div>
+        </section>
+
+        <section id="journey">
+            <div class="container">
+                <h2>Journey</h2>
+                <ol class="timeline">
+                    <li><span class="when">1996</span><span class="what">PhD in physics, UT Austin</span><span class="detail">Numerical relativity</span></li>
+                    <li><span class="when">1996&ndash;2000</span><span class="what">Physicist in academia</span><span class="detail">Black hole collisions on supercomputers</span></li>
+                    <li><span class="when">2000&ndash;2022</span><span class="what">J.P. Morgan</span><span class="detail">Portfolio risk engines for credit risk, capital and stress testing</span></li>
+                    <li><span class="when">Then</span><span class="what">Beacon Platform</span><span class="detail">Led quantitative engineering</span></li>
+                    <li class="now"><span class="when">Now</span><span class="what">Opensee</span><span class="detail">Lead Solutions Engineering</span></li>
+                </ol>
             </div>
         </section>
 
@@ -82,15 +107,102 @@
         <section id="publications">
             <div class="container">
                 <h2>Publications</h2>
-                <p>You can find my complete list of academic publications and research papers here:</p>
-                <a href="publications.html" class="button">View Publications List</a>
+                <p class="lede">A PhD dissertation and 13 papers in numerical relativity, 1996&ndash;2002. Also on <a href="https://inspirehep.net/authors/2292504">INSPIRE</a> and <a href="https://www.researchgate.net/profile/Mijan-Huq">ResearchGate</a>.</p>
+                <div class="publications-list">
+                    <h3 class="pub-group">PhD dissertation</h3>
+                    <div class="publication">
+                        <div class="publication-title">Apparent Horizon Location in Numerical Spacetimes</div>
+                        <div class="publication-authors">M.F. Huq. Advisor: Richard A. Matzner</div>
+                        <div class="publication-venue">Ph.D. dissertation, Physics, The University of Texas at Austin (1996)</div>
+                    </div>
+
+                    <h3 class="pub-group">Journal articles and proceedings</h3>
+                    <div class="publication">
+                        <div class="publication-title">Locating Boosted Kerr and Schwarzschild Apparent Horizons</div>
+                        <div class="publication-authors">M.F. Huq, M.W. Choptuik, R.A. Matzner</div>
+                        <div class="publication-venue">Phys. Rev. D 66, 084024 (2002)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.66.084024">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/0002076">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Generic Tracking of Multiple Apparent Horizons with Level Flow</div>
+                        <div class="publication-authors">D.M. Shoemaker, M.F. Huq, R.A. Matzner</div>
+                        <div class="publication-venue">Phys. Rev. D 62, 124005 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.62.124005">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/0004062">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Grazing Collisions of Black Holes via the Excision of Singularities</div>
+                        <div class="publication-authors">S. Brandt, R. Correll, R. Gómez, M. Huq, P. Laguna, L. Lehner, P. Marronetti, R.A. Matzner, D. Neilsen, J. Pullin, E. Schnetter, D. Shoemaker, J. Winicour</div>
+                        <div class="publication-venue">Phys. Rev. Lett. 85, 5496 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevLett.85.5496">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/0009047">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Causal Differencing in ADM and Conformal ADM Formulations: A Comparison in Spherical Symmetry</div>
+                        <div class="publication-authors">L. Lehner, M.F. Huq, D. Garrison</div>
+                        <div class="publication-venue">Phys. Rev. D 62, 084016 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.62.084016">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/0004065">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Three-Dimensional Adaptive Evolution of Gravitational Waves in Numerical Relativity</div>
+                        <div class="publication-authors">K.C.B. New, D.-I. Choi, J.M. Centrella, P. MacNeice, M.F. Huq, K. Olson</div>
+                        <div class="publication-venue">Phys. Rev. D 62, 084039 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.62.084039">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/0007045">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Towards Stable Evolutions of Excised Black Hole Space-Times via the ADM Equations: A Spherically Symmetric Test</div>
+                        <div class="publication-authors">L. Lehner, M. Huq, M. Anderson, E. Bonning, D. Schaefer, R. Matzner</div>
+                        <div class="publication-venue">Phys. Rev. D 62, 044037 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.62.044037">DOI</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Approximate Analytical Solutions to the Initial Data Problem of Black Hole Binary Systems</div>
+                        <div class="publication-authors">P. Marronetti, M. Huq, P. Laguna, L. Lehner, R.A. Matzner, D. Shoemaker</div>
+                        <div class="publication-venue">Phys. Rev. D 62, 024017 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.62.024017">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/0001077">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Toward Gravitational Wave Detection</div>
+                        <div class="publication-authors">9 authors, including M. Huq</div>
+                        <div class="publication-venue">AIP Conf. Proc. 523, 451 (2000)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1063/1.1291910">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/9911001">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Initial Data and Coordinates for Multiple Black Hole Systems</div>
+                        <div class="publication-authors">R.A. Matzner, M.F. Huq, D. Shoemaker</div>
+                        <div class="publication-venue">Phys. Rev. D 59, 024015 (1999)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevD.59.024015">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/9805023">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Boosted Three-Dimensional Black Hole Evolutions with Singularity Excision</div>
+                        <div class="publication-authors">Binary Black Hole Grand Challenge Alliance (including M. Huq)</div>
+                        <div class="publication-venue">Phys. Rev. Lett. 80, 2512 (1998)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevLett.80.2512">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/9711078">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Gravitational Wave Extraction and Outer Boundary Conditions by Perturbative Matching</div>
+                        <div class="publication-authors">Binary Black Hole Grand Challenge Alliance (including M. Huq)</div>
+                        <div class="publication-venue">Phys. Rev. Lett. 80, 1812 (1998)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevLett.80.1812">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/9709082">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Stable Characteristic Evolution of Generic Three-Dimensional Single Black Hole Space-Times</div>
+                        <div class="publication-authors">Binary Black Hole Grand Challenge Alliance (including M. Huq)</div>
+                        <div class="publication-venue">Phys. Rev. Lett. 80, 3915 (1998)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1103/PhysRevLett.80.3915">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/9801069">arXiv</a></div>
+                    </div>
+                    <div class="publication">
+                        <div class="publication-title">Analysis of &ldquo;Gauge Modes&rdquo; in Linearized Relativity</div>
+                        <div class="publication-authors">R.A. Matzner, M. Huq, et al. (10 authors)</div>
+                        <div class="publication-venue">Class. Quantum Grav. 14, L21 (1997)</div>
+                        <div class="publication-links"><a href="https://doi.org/10.1088/0264-9381/14/1/004">DOI</a> · <a href="https://arxiv.org/abs/gr-qc/9607031">arXiv</a></div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Mijan Huq. All rights reserved.</p>
+            <p>&copy; 2026 Mijan Huq</p>
         </div>
     </footer>
 </body>
