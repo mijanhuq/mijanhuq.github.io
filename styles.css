@@ -195,3 +195,14 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Projects Section */
+.work-item h3 a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.work-item h3 a:hover,
+.work-item p a {
+    color: #3498db;
+}
