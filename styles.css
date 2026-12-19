@@ -1,11 +1,12 @@
 :root {
-    --bg: #ffffff;
-    --band: #f3f4f6;
-    --ink: #14161a;
-    --muted: #5b6270;
-    --rule: #d9dce1;
-    --accent: #1f4fd6;
-    --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --bg: #070b1a;
+    --band: #0d1430;
+    --ink: #e9edf7;
+    --muted: #9aa4bf;
+    --rule: #222b4d;
+    --accent: #5fd4e0;
+    --hot: #ff7a45;
+    --serif: 'Space Grotesk', 'Inter', Arial, sans-serif;
     --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
 }
 
@@ -60,7 +61,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 10;
-    background: rgba(255, 255, 255, 0.94);
+    background: rgba(7, 11, 26, 0.88);
     backdrop-filter: blur(6px);
     border-bottom: 1px solid var(--rule);
 }
@@ -103,8 +104,25 @@ nav ul a:hover {
 
 /* Hero */
 #hero {
-    padding: 96px 0 72px;
+    position: relative;
+    overflow: hidden;
+    min-height: min(78vh, 720px);
+    display: flex;
+    align-items: flex-end;
+    padding: 120px 0 72px;
     border-bottom: 1px solid var(--rule);
+}
+
+#spacetime {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#hero > .container {
+    position: relative;
+    width: 100%;
 }
 
 #hero h1 {
@@ -237,12 +255,13 @@ h3 {
 }
 
 .timeline li.now {
-    border-top-color: var(--accent);
+    border-top-color: var(--hot);
 }
 
 .timeline li.now::before {
-    background: var(--accent);
-    border-color: var(--accent);
+    background: var(--hot);
+    border-color: var(--hot);
+    box-shadow: 0 0 12px var(--hot);
 }
 
 .timeline .when {
@@ -274,14 +293,14 @@ h3 {
 
 .research-item,
 .work-item {
-    border-top: 2px solid var(--ink);
+    border-top: 2px solid var(--accent);
     padding-top: 16px;
 }
 
 .research-item p,
 .work-item p {
     font-size: 0.97rem;
-    color: #2e333b;
+    color: #c5cbe0;
 }
 
 .work-item h3 a {
