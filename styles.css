@@ -374,3 +374,13 @@ footer {
 #hero > .container {
     gap: 0;
 }
+
+#projects .sub {
+    margin-top: 40px;
+    font-size: 1rem;
+    color: var(--muted);
+}
+
+#projects .sub .note {
+    font-weight: 400;
+}
